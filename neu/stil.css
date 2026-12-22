@@ -1,0 +1,186 @@
+@font-face{font-family:Anybody;src:url(fonts/anybody-latin-ext-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Anybody;src:url(fonts/anybody-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:50% 150%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC}
+@font-face{font-family:Schibsted;src:url(fonts/schibsted-grotesk-latin-ext-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Schibsted;src:url(fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC}
+@font-face{font-family:Handschrift;src:url(fonts/patrick-hand-latin-ext-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Handschrift;src:url(fonts/patrick-hand-latin-400-normal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC}
+
+/* Drei Stufen: fertig (Standard), wireframe, skizze */
+:root{
+  --blau:#1D2FD1; --gelb:#FFDF2E; --text:#000; --leise:#4A4A4A; --linie:#000; --flaeche:#fff;
+  --auf-blau:#fff; --schrift:Schibsted,"Helvetica Neue",Arial,sans-serif; --titel:Anybody,"Arial Black",sans-serif;
+  --rand:clamp(1.1rem,4vw,4rem); --abstand:clamp(4.5rem,10vw,9rem);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--flaeche);color:var(--text);font:400 1.0625rem/1.55 var(--schrift);padding-bottom:5rem}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+ul{padding:0;list-style:none}
+section[id]{scroll-margin-top:1rem}
+.sprung{position:absolute;left:-999px}
+.sprung:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.7rem 1rem;z-index:9}
+
+/* Titel */
+h2{font:800 clamp(2rem,5.4vw,4.75rem)/1 var(--titel);font-stretch:125%;letter-spacing:-.02em;text-wrap:balance}
+h3{font:750 clamp(1.4rem,2.3vw,2.1rem)/1.12 var(--titel);font-stretch:105%;letter-spacing:-.01em;text-wrap:balance}
+.vorspann{max-width:38em;margin-top:1.2rem;font-size:1.2rem;line-height:1.5}
+
+/* Kopf und Einstieg */
+.einstieg{background:var(--blau);color:var(--auf-blau);padding:0 var(--rand)}
+.einstieg :focus-visible{outline-color:currentColor}
+.kopf{display:flex;flex-wrap:wrap;gap:.3rem 2rem;align-items:baseline;justify-content:space-between;padding:1.3rem 0}
+.kopf>a{font-weight:700;text-decoration:none;font-size:1.15rem}
+.kopf ul{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.kopf li a{display:block;padding:.5rem 0}
+h1{font:850 min(8.35vw,18.5vh)/.95 var(--titel);letter-spacing:-.02em;padding:clamp(1.6rem,3vw,3rem) 0 clamp(1.6rem,3vw,2.8rem)}
+h1 span{display:block}
+h1 .eng{font-stretch:50%;letter-spacing:.012em;font-size:1.12em;line-height:.98}
+h1 .weit{font-stretch:150%;font-weight:600}
+.einstieg-unten{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(2rem,5vw,5rem);align-items:start}
+.einstieg-text{padding-bottom:clamp(2rem,5vw,4.5rem)}
+.einstieg-text p{max-width:32em;font-size:1.2rem;line-height:1.5}
+.einstieg-text p+p{margin-top:1rem}
+.knoepfe{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.knopf{display:inline-block;padding:.85rem 1.3rem;background:var(--gelb);color:#000;font-weight:700;text-decoration:none;border:2px solid var(--gelb)}
+.knopf:hover{background:#fff;border-color:#fff}
+.knopf.zwei{background:none;color:inherit;border-color:currentColor}
+.knopf.zwei:hover{background:#fff;color:#000;border-color:#fff}
+.buehne figcaption{padding:.7rem 0;font-size:.98rem}
+.buehne [data-zeig]{display:none}
+.buehne .rahmen{aspect-ratio:1334/864;overflow:hidden;background:#fff}
+.buehne img{height:100%;object-fit:cover;object-position:left top}
+
+/* Projekte */
+.block{padding:var(--abstand) var(--rand) 0}
+.projekt{display:grid;gap:clamp(1.2rem,3vw,3rem)}
+.projekt a.bild{display:block}
+.bild{position:relative;overflow:hidden;background:#eee}
+.block .bild{border:2px solid #000}
+.angaben{font-size:1rem;color:var(--leise);margin-top:.35rem}
+.projekt p:not(.angaben){margin-top:.9rem;max-width:36em}
+.links{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;margin-top:1.1rem}
+.links a{font-weight:700;padding:.35rem 0}
+.gross{grid-template-columns:minmax(0,8fr) minmax(0,4fr);align-items:end;margin-top:clamp(2.2rem,5vw,4rem)}
+.verlauf{display:grid;gap:clamp(1rem,2vw,1.6rem)}
+.verlauf .bild:nth-child(1){width:78%}
+.verlauf .bild:nth-child(2){width:88%;justify-self:end;margin-top:-9%}
+.zahlen{display:grid;gap:1rem;margin-top:1.4rem}
+.zahlen div{border-top:2px solid var(--linie);padding-top:.5rem}
+.zahlen dt{font-weight:700}
+.portal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.4rem clamp(1.2rem,3vw,3rem);margin-top:clamp(2.2rem,5vw,4rem)}
+.portal .bild{align-self:end}
+.portal p+p{margin-top:.9rem}
+.portal+.gross{margin-top:clamp(3.5rem,8vw,7rem)}
+.paar{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(1.5rem,4vw,4rem);margin-top:clamp(3.5rem,8vw,7rem);align-items:start}
+.paar .projekt{gap:1.2rem}
+.paar .projekt:nth-child(2){margin-top:clamp(0rem,9vw,8rem)}
+.quer{grid-template-columns:minmax(0,4fr) minmax(0,8fr);align-items:end;margin-top:clamp(3.5rem,8vw,7rem)}
+.quer .bild{margin-right:calc(var(--rand)*-1);order:2}
+.konzepte{margin-top:clamp(3.5rem,8vw,7rem)}
+.konzepte ul{display:grid;grid-template-columns:3fr 5fr 6fr;gap:clamp(1.2rem,2.5vw,2.5rem);align-items:end;margin-top:1.8rem}
+.konzepte li p{margin-top:.5rem}
+.konzepte .name{font-weight:700;margin-top:.8rem;display:inline-block;font-size:1.15rem}
+
+/* Stärken */
+.staerken{margin-top:clamp(2rem,4vw,3.5rem)}
+.staerken li{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:.8rem clamp(1.5rem,4vw,4rem);border-top:2px solid var(--linie);padding:1.5rem 0 2.4rem}
+.staerken h3{font-size:clamp(1.55rem,3.1vw,2.9rem);max-width:13em}
+.staerken p{max-width:36em}
+
+/* Eigene Produkte */
+.eigen{background:var(--gelb);color:#000;margin-top:var(--abstand);padding:var(--abstand) var(--rand);--leise:#3b3300}
+.eigen .bild{background:#0000}
+.check.dergi{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.dergi .bild{width:min(100%,31rem);justify-self:end}
+.serie{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:center;margin-top:clamp(2.2rem,5vw,4rem)}
+.faecher{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;aspect-ratio:5/3.05;align-items:start;overflow:hidden}
+.faecher .bild:nth-child(2){margin-top:9%}
+.faecher .bild:nth-child(3){margin-top:18%}
+.check{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:center;margin-top:clamp(3.5rem,8vw,7rem)}
+
+/* Werdegang */
+.werdegang{margin-top:clamp(2rem,4vw,3.5rem)}
+.station{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:.4rem 2rem;border-top:2px solid var(--linie);padding:1.3rem 0 2.1rem}
+.station .zeit{font-weight:700;font-variant-numeric:tabular-nums}
+.station h4{margin:0;font:700 1.3rem/1.25 var(--schrift)}
+.station ul{list-style:disc;padding-left:1.15em;margin-top:.7rem;max-width:44em}
+.station li+li{margin-top:.3rem}
+.zwischen{margin:clamp(2.5rem,5vw,4rem) 0 1.4rem}
+.koennen{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.6rem 3rem}
+.koennen dt{font-weight:700}
+
+/* Kontakt */
+.kontakt{background:var(--blau);color:var(--auf-blau);margin-top:var(--abstand);padding:var(--abstand) var(--rand) 2rem}
+.kontakt :focus-visible{outline-color:currentColor}
+.mail{display:inline-block;margin-top:2rem;font:700 clamp(1.35rem,4.6vw,3.8rem)/1.1 var(--titel);font-stretch:85%;overflow-wrap:anywhere}
+.fuss{display:flex;flex-wrap:wrap;gap:.4rem 2rem;justify-content:space-between;margin-top:var(--abstand)}
+.fuss a{padding:.4rem 0;display:inline-block}
+
+/* Umschalter */
+.schalter{position:fixed;z-index:5;left:50%;bottom:max(.8rem,env(safe-area-inset-bottom));transform:translateX(-50%);display:flex;margin:0;padding:0;border:2px solid #000;background:#fff;color:#000;font:700 1rem/1 Schibsted,Arial,sans-serif}
+.schalter[hidden]{display:none}
+.schalter legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.schalter label{position:relative;cursor:pointer}
+.schalter input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.schalter span{display:block;padding:.85rem 1.05rem}
+.schalter label+label span{border-left:2px solid #000}
+.schalter label:hover span{background:#eee}
+.schalter input:checked+span{background:#000;color:#fff}
+.schalter input:focus-visible+span{outline:3px solid #1D2FD1;outline-offset:3px}
+
+/* Stufe: Wireframe */
+[data-stufe=wireframe]{--blau:#ECECEC;--gelb:#DADADA;--text:#333;--leise:#5c5c5c;--linie:#9a9a9a;--auf-blau:#333;--schrift:Arial,Helvetica,sans-serif;--titel:Arial,Helvetica,sans-serif}
+[data-stufe=wireframe] .eigen{background:#F6F6F6}
+[data-stufe=wireframe] h1,[data-stufe=wireframe] h2,[data-stufe=wireframe] h3{font-weight:700}
+[data-stufe=wireframe] h1 span{font-size:1em;letter-spacing:-.03em;font-weight:700;line-height:.95}
+[data-stufe=wireframe] .knopf{border-color:#777;border-radius:6px}
+[data-stufe=wireframe] :is(section,.einstieg){outline:1px dashed #a5a5a5;outline-offset:-1px}
+
+/* Stufe: Skizze */
+[data-stufe=skizze]{--blau:transparent;--gelb:transparent;--text:#1b2a9b;--leise:#1b2a9b;--linie:#1b2a9b;--auf-blau:#1b2a9b;--schrift:Handschrift,"Comic Sans MS",cursive;--titel:Handschrift,"Comic Sans MS",cursive;--flaeche:#fff}
+[data-stufe=skizze] body{font-size:1.25rem;line-height:1.4;background-image:linear-gradient(#b9b3a6 1px,transparent 1px),linear-gradient(90deg,#b9b3a6 1px,transparent 1px);background-size:28px 28px}
+[data-stufe=skizze] :is(h1,h2,h3,.mail){font-weight:400;letter-spacing:0}
+[data-stufe=skizze] h1{font-size:min(12vw,20vh);line-height:.9}
+[data-stufe=skizze] h1 span{font-size:1em;font-weight:400;letter-spacing:0;line-height:.9}
+[data-stufe=skizze] :is(p,li,dd,dt,h4,h3,h2,.zeit,figcaption){text-shadow:0 0 6px #fff,0 0 6px #fff,0 0 3px #fff}
+[data-stufe=skizze] .eigen{color:#1b2a9b;--leise:#1b2a9b}
+[data-stufe=skizze] .knopf{color:#1b2a9b;background:#fff;border-color:#1b2a9b;border-radius:255px 15px 225px 15px/15px 225px 15px 255px}
+[data-stufe=skizze] :is(.zahlen div,.station){border-top-width:2px;border-radius:200px 30px 0 0/6px 4px 0 0}
+[data-stufe=skizze] .station h4{font-size:1.5rem}
+
+/* Bilder werden in Skizze und Wireframe zu durchgekreuzten Kästen */
+:is([data-stufe=skizze],[data-stufe=wireframe]) .bild{border:2px solid var(--linie);background:
+  linear-gradient(to top right,transparent calc(50% - 1px),var(--linie) calc(50% - 1px),var(--linie) calc(50% + 1px),transparent calc(50% + 1px)),
+  linear-gradient(to bottom right,transparent calc(50% - 1px),var(--linie) calc(50% - 1px),var(--linie) calc(50% + 1px),transparent calc(50% + 1px)),#fff}
+:is([data-stufe=skizze],[data-stufe=wireframe]) .bild img{opacity:0}
+[data-stufe=skizze] .bild{border-radius:20px 225px 15px 255px/225px 15px 255px 15px;border-radius:12px 30px 14px 26px/26px 12px 30px 14px}
+:root:not([data-stufe]) .buehne [data-zeig=fertig],[data-stufe=fertig] .buehne [data-zeig=fertig],[data-stufe=wireframe] .buehne [data-zeig=wireframe],[data-stufe=skizze] .buehne [data-zeig=skizze]{display:block}
+
+@media (max-width:760px){
+  h1{font-size:8.6vw}
+  .einstieg-unten,.portal,.gross,.quer,.paar,.serie,.check,.check.dergi,.staerken li{grid-template-columns:minmax(0,1fr)}
+  .einstieg-text{padding-bottom:0}
+  .quer .bild{margin-inline:calc(var(--rand)*-1)}
+  .quer .bild,.check .bild{order:0}
+  .check>div:not(.bild){order:1}
+  .dergi .bild{justify-self:start;width:min(100%,24rem)}
+  .paar .projekt:nth-child(2){margin-top:1.5rem}
+  .konzepte ul{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+  .konzepte li:nth-child(3){grid-column:1/-1}
+  .station{grid-template-columns:minmax(0,1fr)}
+  .kopf ul{gap:0 .85rem;font-size:.92rem}
+  h1 .eng{line-height:1.05}
+  .schalter span{padding:.8rem .85rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.schalter{display:none}}
+
+/* Rechtliches */
+.recht{max-width:44em;padding:2rem var(--rand)}
+.recht h1{font-size:clamp(2rem,6vw,3.6rem);font-stretch:110%;padding:2rem 0 1rem;line-height:1}
+.recht h2{font-size:1.35rem;font-stretch:100%;letter-spacing:0;margin:2rem 0 .5rem;line-height:1.2}
+.recht p+p{margin-top:.8rem}
