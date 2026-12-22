@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://merve-eser.de/sitemap.xml

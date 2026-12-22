@@ -4,11 +4,23 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Fußballcamp Antalya – Landingpage · Merve Eser</title>
-  <meta name="description" content="Case Study: Landingpage für das VfB Stuttgart Kinder-Fußballcamp im Miracle Resort Antalya – UX/UI Design und Frontend-Umsetzung von Merve Eser." />
-  <meta property="og:title" content="Fußballcamp Antalya – Landingpage · Case Study von Merve Eser" />
-  <meta property="og:description" content="UX/UI Design und Frontend-Umsetzung der Landingpage für das VfB Stuttgart Kinder-Fußballcamps im Miracle Resort Antalya." />
-  <meta property="og:type" content="website" />
+  <title>Fußballcamp Antalya: Landingpage und Redesign | Merve Eser</title>
+<meta name="description" content="Landingpage für ein Kinder-Fußballcamp in Antalya: Konzept, UX/UI-Design und Frontend mit HTML, CSS und JavaScript von Merve Eser.">
+<link rel="canonical" href="https://merve-eser.de/fussballcamp">
+<meta property="og:title" content="Fußballcamp Antalya: Landingpage und Redesign | Merve Eser">
+<meta property="og:description" content="Landingpage für ein Kinder-Fußballcamp in Antalya: Konzept, UX/UI-Design und Frontend mit HTML, CSS und JavaScript von Merve Eser.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://merve-eser.de/fussballcamp">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Merve Eser">
+<meta property="og:image" content="https://merve-eser.de/vorschau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "name": "Fußballcamp Antalya: Landingpage und Redesign", "description": "Landingpage für ein Kinder-Fußballcamp in Antalya: Konzept, UX/UI-Design und Frontend mit HTML, CSS und JavaScript von Merve Eser.", "url": "https://merve-eser.de/fussballcamp", "inLanguage": "de", "image": "https://merve-eser.de/neu/img/fussballcamp.webp", "author": {"@type": "Person", "@id": "https://merve-eser.de/#person", "name": "Merve Eser", "url": "https://merve-eser.de/"}}]}</script>
 
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" crossorigin="anonymous" />
@@ -522,14 +534,14 @@
       border:1px solid #e5e7eb;
     }
 
-    .swatch-primary{background:var(--color-primary);}
-    .swatch-accent{background:var(--color-accent);}
-    .swatch-sun{background:var(--color-sun);}
-    .swatch-new-700{background:var(--new-brand-700);}
-    .swatch-new-900{background:var(--new-brand-900);}
-    .swatch-new-accent{background:var(--new-accent-600);}
-    .swatch-new-muted{background:var(--new-muted);}
-    .swatch-new-text2{background:var(--new-text-2);}
+    .swatch-primary{background:#791e56;}
+    .swatch-accent{background:#a16188;}
+    .swatch-sun{background:#fbbf24;}
+    .swatch-new-700{background:#05367c;}
+    .swatch-new-900{background:#0b4aa2;}
+    .swatch-new-accent{background:#f59e0b;}
+    .swatch-new-muted{background:#f6f8fc;}
+    .swatch-new-text2{background:#334155;}
 
     .shadow-grid{
       display:grid;
@@ -1350,15 +1362,13 @@
       }
     }
   </style>
+<link rel="stylesheet" href="neu/fall.css">
 </head>
 
 <body>
   <header class="site" role="banner">
     <div class="nav">
-      <div class="brand">
-        Merve Eser
-        <small>UX/UI · Frontend</small>
-      </div>
+      <div class="brand"><a href="/">Merve Eser</a></div>
 
       <button class="menu-toggle" type="button" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="main-menu">
         <i class="fa-solid fa-bars"></i>
@@ -1850,7 +1860,7 @@
                 <button class="insta-arrow insta-arrow-right" type="button" aria-label="Nächstes Bild" id="insta-next">
                   <i class="fa-solid fa-chevron-right"></i>
                 </button>
-                <img id="insta-slide" src="./img/w1.png" alt="Instagram Post Fußballcamp Antalya" loading="lazy">
+                <img id="insta-slide" src="./img/w1.PNG" alt="Instagram Post Fußballcamp Antalya" loading="lazy">
                 <div class="insta-carousel-nav" aria-hidden="true">
                   <span class="insta-dot active" data-dot="0"></span>
                   <span class="insta-dot" data-dot="1"></span>
@@ -1999,7 +2009,7 @@
         });
       }
 
-      const instaImages = ['./img/w1.png', './img/w2.png', './img/w3.png'];
+      const instaImages = ['./img/w1.PNG', './img/w2.PNG', './img/w3.PNG'];
       let instaIndex = 0;
       const instaImgEl = document.getElementById('insta-slide');
       const instaPrev = document.getElementById('insta-prev');
