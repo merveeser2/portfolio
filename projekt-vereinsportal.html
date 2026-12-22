@@ -21,19 +21,21 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CreativeWork", "name": "Vereins-Partnerportal: UX/UI-Design und Prototyp", "description": "So funktioniert das Vereins-Partnerportal: Fußballvereine empfehlen Interessenten und sehen jederzeit ihre Provision. Konzept, Design und Prototyp von Merve Eser.", "url": "https://merve-eser.de/projekt-vereinsportal", "inLanguage": "de", "image": "https://merve-eser.de/neu/img/portal-start.webp", "author": {"@type": "Person", "@id": "https://merve-eser.de/#person", "name": "Merve Eser", "url": "https://merve-eser.de/"}}]}</script>
 <meta name="theme-color" content="#ffffff">
-<link rel="stylesheet" href="neu/stil6.css">
+<link rel="stylesheet" href="neu/stil7.css">
+<link rel="stylesheet" href="neu/effekte.css">
 </head>
 <body>
 <a class="sprung" href="#inhalt">Zum Inhalt springen</a>
-<header class="mitte kopf">
+<header class="kopf"><div class="mitte">
     <a href="/">Merve Eser</a>
-    <nav aria-label="Hauptmenü"><ul>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menue" aria-label="Menü öffnen"><span></span></button>
+    <nav id="menue" aria-label="Hauptmenü"><ul>
       <li><a href="/#arbeiten">Projekte</a></li>
       <li><a href="/#skills">Skills</a></li>
       <li><a href="/#werdegang">Werdegang</a></li>
       <li><a href="#kontakt">Kontakt</a></li>
     </ul></nav>
-</header>
+</div></header>
 
 <main id="inhalt" tabindex="-1" class="fall">
 <div class="mitte">
@@ -114,5 +116,7 @@
   <p class="knoepfe"><a class="knopf" href="mailto:eser.merve@gmx.de">eser.merve@gmx.de</a><a class="knopf zwei" href="tel:+4917647627017">+49 176 47627017</a><a class="knopf zwei" href="https://www.linkedin.com/in/merve-eser43/">LinkedIn</a><a class="knopf zwei" href="https://wa.me/4917647627017">WhatsApp</a></p>
   <div class="ende"><span>© 2026 Merve Eser</span><a href="impressum.html">Impressum und Datenschutz</a></div>
 </div></footer>
+<script src="neu/menue.js"></script>
+<script src="neu/effekte.js"></script>
 </body>
 </html>

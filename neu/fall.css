@@ -32,3 +32,44 @@ h1{line-height:1.1!important}
 footer{background:#4c2046!important;border:0!important;color:#fff!important}
 footer *{color:#fff!important}
 :focus-visible{outline:3px solid #b3003c!important;outline-offset:3px!important}
+/* Burger-Menue und Handy */
+.menu-toggle i,.menu-toggle span{display:none!important}
+.menu-toggle{width:48px!important;height:48px!important;padding:0!important;margin-right:-10px!important;border:0!important;background:none!important;position:relative}
+.menu-toggle::before,.menu-toggle::after{content:"";position:absolute;left:10px;width:28px;height:3px;border-radius:2px;background:#4c2046;transition:transform .2s}
+.menu-toggle::before{top:13px;box-shadow:0 9px 0 #4c2046}
+.menu-toggle::after{top:31px}
+.menu-toggle[aria-expanded="true"]::before{box-shadow:none;transform:translateY(9px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"]::after{transform:translateY(-9px) rotate(-45deg)}
+@media (max-width:767px){
+  html{scroll-padding-top:4.5rem}
+  .container,header.site .nav{width:auto!important;max-width:none!important;margin:0!important;padding-left:1.25rem!important;padding-right:1.25rem!important}
+  .menu.is-open{left:0!important;right:0!important;border-radius:0!important;padding:.3rem 1.25rem 1rem!important;gap:0!important;background:#fff!important;border:0!important;border-bottom:1px solid #d6d1d5!important;box-shadow:0 14px 24px rgb(0 0 0/.12)!important}
+  .menu.is-open a{padding:.85rem 0!important;font-size:1.1875rem!important;font-weight:700!important;text-align:left!important;justify-content:flex-start!important}
+  .menu.is-open a+a{border-top:1px solid #d6d1d5!important}
+  .hero-meta{display:flex!important;flex-direction:row!important;flex-wrap:wrap!important;gap:.5rem!important;align-items:flex-start!important}
+  .hero-meta .chip{width:auto!important;padding:.3rem .65rem!important}
+  h1{font-size:1.9rem!important}
+  h2{font-size:1.65rem!important}
+  p,li{font-size:1.0625rem!important}
+}
+@media (prefers-reduced-motion:reduce){.menu-toggle::before,.menu-toggle::after{transition:none}}
+@media (min-width:768px) and (max-width:1260px){.container,header.site .nav{width:auto!important;max-width:none!important;margin-left:0!important;margin-right:0!important;padding-left:1.5rem!important;padding-right:1.5rem!important}}
+/* Bildflaechen */
+.gallery figure{background:#eee7ec!important;border:1px solid #c9bcc6!important;border-radius:8px!important;padding:.9rem!important;box-shadow:none!important}
+.gallery figure img{border:1px solid #c9bcc6!important;border-radius:4px!important;background:#fff!important}
+.gallery{gap:1.5rem!important}
+.hero-highlight-card,.hero-tldr,.hero-highlight-card *,.hero-tldr *{font-size:1.0625rem!important}
+.preview-card,.hero-media-card{background:#eee7ec!important;border-color:#c9bcc6!important;border-radius:8px!important;padding:.9rem!important}
+.preview-card img,.hero-media-card video{border:1px solid #c9bcc6!important;border-radius:4px!important}
+.hero-media-grid img{border:1px solid #c9bcc6!important}
+.type-card,.color-card,.card,.meta-card,.kpi-card,.kpi,.phase-card,.media-card,.social-card{border-radius:8px!important}
+.meta-card{background:#f7f3f6!important}
+.meta-card *,.kpi-card *{font-size:1rem!important}
+.kpi-card>:first-child{font-size:1.25rem!important}
+figcaption{margin-top:.9rem!important;font-size:1rem!important}
+/* Lesbarkeit auf hellen Flaechen */
+.hero-media-card,.hero-media-card :not(i):not(.btn):not(.btn *):not(.is-active):not(.iphone-frame *){color:#1d1820!important}
+.gallery figure img{object-fit:contain!important}
+.meta-grid,.kpi-grid{margin-bottom:1.25rem!important}
+img[src*="WE.png"]{border:1px solid #c9bcc6!important;border-radius:4px!important;padding:.8rem!important;background:#eee7ec!important}
+.hero-media-card>:last-child,.preview-card>:last-child{margin-top:.6rem}
