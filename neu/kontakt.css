@@ -1,0 +1,12 @@
+/* Kontaktbereich am Ende der Projektseiten */
+footer.kontaktfuss{margin-top:4rem!important;padding:3.5rem 0 1.5rem!important;text-align:left!important}
+.kontaktfuss h2{color:#fff!important;margin:0 0 .7rem!important;font-size:clamp(1.9rem,3.4vw,2.75rem)!important;line-height:1.1!important}
+.kontaktfuss p{margin:0!important}
+.kontaktfuss .kf-knoepfe{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem!important}
+.kontaktfuss .kf{padding:.75rem 1.3rem;border:2px solid #fff;border-radius:4px;font-size:1.125rem;font-weight:700;text-decoration:none}
+.kontaktfuss .kf:hover{background:#623059}
+.kontaktfuss .kf.voll{background:#fff;color:#4c2046!important}
+.kontaktfuss .kf.voll:hover{background:#eee3ec}
+.kontaktfuss :focus-visible{outline-color:#fff!important}
+.kf-ende{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;margin-top:3rem;padding-top:1rem;border-top:1px solid #80607b}
+@media (max-width:700px){.kontaktfuss .kf{flex:1 1 100%;text-align:center}}
