@@ -1,0 +1,78 @@
+/* Startseite */
+.auftakt{background:var(--ton);color:#fff;padding:clamp(2.6rem,5vw,4.2rem) 0 clamp(9rem,20vw,17rem)}
+.auftakt :focus-visible{outline-color:#fff}
+.auftakt .mitte{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:2rem 3rem;align-items:end}
+.name{display:flex;align-items:center;gap:.9rem;font-size:1.25rem;font-weight:600;line-height:1.25}
+.name img{width:64px;height:64px;border-radius:50%;flex:none}
+.auftakt h1{margin-top:1.4rem;font-size:clamp(2.5rem,5.5vw,4.35rem);line-height:1.02;letter-spacing:-.02em}
+.dabei p{font-size:1.25rem;line-height:1.45}
+.dabei p+p{margin-top:.8rem}
+.dabei .knoepfe{margin-top:1.5rem!important;font-size:1.1875rem}
+.beweis{margin:calc(-1*clamp(7rem,17vw,14rem)) 0 0}
+.regler{--x:0%;position:relative;overflow:hidden;border-radius:8px;border:1px solid var(--bildrand);box-shadow:0 22px 60px rgb(29 24 32/.28);background:#fff;container-type:inline-size}
+.regler img{width:100%;height:auto}
+.roh{position:absolute;inset:0;overflow:hidden;margin:0;padding:1.6cqw 2cqw;background:#1d1820;color:#e2d5df;font:400 1.32cqw/1.62 ui-monospace,Menlo,Consolas,monospace;white-space:pre;clip-path:inset(0 calc(100% - var(--x)) 0 0)}
+.griff{position:absolute;top:0;bottom:0;left:var(--x);width:4px;margin-left:-2px;background:#b3003c;pointer-events:none}
+.griff::after{content:"";position:absolute;left:50%;top:50%;width:52px;height:52px;translate:-50% -50%;border-radius:50%;background:#b3003c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 7l-5 5 5 5M16 7l5 5-5 5'/%3E%3C/svg%3E") center/30px no-repeat;box-shadow:0 4px 14px rgb(0 0 0/.35)}
+.regler input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.regler:has(input:focus-visible){outline:3px solid #b3003c;outline-offset:4px}
+.beweis figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 2rem;margin-top:1rem}
+.fallbild{margin-top:clamp(3.5rem,7vw,6rem)}
+h2+.fallbild{margin-top:2.6rem}
+.fallbild header{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1.2rem}
+.fallbild h3{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.fallbild header p{color:var(--leise)}
+.flaeche{margin-top:1.2rem;border-radius:8px;background:var(--flaeche);padding:clamp(1rem,3.4vw,3rem)}
+.flaeche img{height:auto;border-radius:6px;background:#fff}
+.flaeche.lila{background:#4c2046}.flaeche.blau{background:#d7e5f7}
+.geraete{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(7rem,21%,14.5rem);gap:clamp(1rem,3vw,2.6rem);align-items:center}
+.geraete .breit{width:100%;box-shadow:0 14px 36px rgb(29 24 32/.24)}
+.geraete .telefon{width:100%;border-radius:clamp(1rem,2.4vw,1.9rem);box-shadow:0 14px 36px rgb(29 24 32/.3)}
+.forschung{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(1.2rem,2.6vw,2.2rem);align-items:start}
+.forschung figure{margin:0}.forschung figure img{width:100%}
+.forschung figcaption{color:var(--text);margin-top:.6rem}
+.note p{font-size:1.3rem;font-weight:600;line-height:1.3}
+.note strong{font-size:clamp(3.2rem,6vw,4.8rem);line-height:.9;letter-spacing:-.03em;color:var(--ton);margin-right:.1em}
+.note .klein{font-size:1.0625rem;font-weight:400;margin-top:.9rem;line-height:1.45}
+.skala{position:relative;height:14px;margin-top:1rem;border-radius:7px;background:#cdbdc9}
+.skala i{position:absolute;inset:0 auto 0 0;left:0!important;width:80%;border-radius:7px;background:var(--ton)}
+.skala em{position:absolute;top:-6px;bottom:-6px;width:4px;margin-left:-2px;background:#b3003c;outline:2px solid var(--flaeche)}
+.dreiklang{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem 2.6rem;margin-top:1.8rem}
+.dreiklang dt{font-weight:700;color:var(--ton)}
+.dreiklang dd{margin-top:.2rem}
+.weiterlesen{display:inline-block;margin-top:1.1rem;padding:.5rem 0;font-weight:700;color:var(--ton);text-decoration-thickness:2px}
+.weiterlesen:hover{text-decoration-thickness:4px}
+.raster.zwei{grid-template-columns:repeat(2,minmax(0,1fr))}
+.raster+.raster{margin-top:2.8rem}
+.weiter{max-width:46rem}
+.ablauf{margin-top:2rem}
+.ablauf div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:.3rem 2.5rem;align-items:baseline;padding:1.15rem 0;border-top:1px solid var(--linie)}
+.ablauf dt{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.1;font-weight:700;color:var(--ton)}
+.ablauf .womit{color:var(--leise)}
+.person{display:grid;grid-template-columns:clamp(8rem,15vw,11rem) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.person img{width:100%;height:auto;border-radius:50%}
+.person p{margin-top:.8rem;font-size:1.25rem;max-width:40em}
+@media (max-width:800px){
+  .auftakt .mitte,.forschung,.dreiklang{grid-template-columns:minmax(0,1fr)}
+  .auftakt{padding:1.8rem 0 8rem}
+  .beweis{margin-top:-6.4rem}
+  .raster.zwei{grid-template-columns:minmax(0,1fr)}
+  .roh{font-size:2.15cqw}
+  .griff::after{width:44px;height:44px;background-size:26px}
+  .ablauf div{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .name{font-size:1.0625rem}.name img{width:52px;height:52px}
+  .auftakt h1{margin-top:1rem;font-size:clamp(2.35rem,11.5vw,3.2rem);text-wrap:balance}
+  .dabei p{font-size:1.125rem}
+  .dabei .knoepfe{font-size:1.0625rem}.dabei .knopf{flex:1 1 9rem;text-align:center;padding:.8rem .6rem;white-space:nowrap}
+  .raster.zwei,.raster+.raster{margin-top:0}.raster.zwei{margin-top:1.4rem}
+  .geraete{grid-template-columns:minmax(0,1fr) 30%;gap:.8rem}
+  .geraete .telefon{border-radius:.7rem}
+  .person{grid-template-columns:minmax(0,1fr)}.person img{width:8.5rem}
+  .person p{font-size:1.125rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .satz>*,.dabei{animation:fx-auf .7s ease-out backwards}
+  .satz h1{animation-delay:.1s}.dabei{animation-delay:.2s}
+}
