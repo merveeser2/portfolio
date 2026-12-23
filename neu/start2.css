@@ -1,0 +1,80 @@
+/* Startseite */
+.auftakt{background:var(--ton);color:#fff;padding:clamp(2.6rem,5vw,4.2rem) 0 clamp(9rem,20vw,17rem)}
+.auftakt :focus-visible{outline-color:#fff}
+.auftakt .mitte{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,5fr);gap:2rem 3rem;align-items:end}
+.name{display:flex;align-items:center;gap:.9rem;font-size:1.25rem;font-weight:600;line-height:1.25}
+.name img{width:64px;height:64px;border-radius:50%;flex:none}
+.auftakt h1{margin-top:1.4rem;font-size:clamp(2.5rem,5.5vw,4.35rem);line-height:1.02;letter-spacing:-.02em}
+.dabei p{font-size:1.25rem;line-height:1.45}
+.dabei p+p{margin-top:.8rem}
+.dabei .knoepfe{margin-top:1.5rem!important;font-size:1.1875rem}
+.buehnenbild{margin:calc(-1*clamp(7rem,17vw,14rem)) 0 0}
+.trio{position:relative;padding-bottom:3.2rem}
+.trio a{display:block;transition:translate .25s ease-out}
+.trio img{width:100%;height:auto}
+.trio .mitteBild{width:74%;margin-inline:auto}
+.trio .mitteBild img{border-radius:10px;box-shadow:0 22px 60px rgb(29 24 32/.3)}
+.trio .handy{position:absolute;bottom:0;width:17.5%}
+.trio .links{left:3.5%}.trio .rechts{right:3.5%}
+.trio .handy img{border-radius:clamp(.9rem,2.3vw,2rem);box-shadow:0 16px 44px rgb(29 24 32/.42)}
+.trio .rechts img{border:clamp(3px,.55vw,7px) solid #1d1820;background:#1d1820}
+.trio a:hover{translate:0 -6px}
+.fallbild{margin-top:clamp(3.5rem,7vw,6rem)}
+h2+.fallbild{margin-top:2.6rem}
+.fallbild header{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem 1.2rem}
+.fallbild h3{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.1;font-weight:700;letter-spacing:-.01em}
+.fallbild header p{color:var(--leise)}
+.flaeche{margin-top:1.2rem;border-radius:8px;background:var(--flaeche);padding:clamp(1rem,3.4vw,3rem)}
+.flaeche img{height:auto;border-radius:6px;background:#fff}
+.flaeche.lila{background:#4c2046}.flaeche.blau{background:#d7e5f7}
+.geraete{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(7rem,21%,14.5rem);gap:clamp(1rem,3vw,2.6rem);align-items:center}
+.geraete .breit{width:100%;box-shadow:0 14px 36px rgb(29 24 32/.24)}
+.geraete .telefon{width:100%;border-radius:clamp(1rem,2.4vw,1.9rem);box-shadow:0 14px 36px rgb(29 24 32/.3)}
+.forschung{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(1.2rem,2.6vw,2.2rem);align-items:start}
+.forschung figure{margin:0}.forschung figure img{width:100%}
+.forschung figcaption{color:var(--text);margin-top:.6rem}
+.note p{font-size:1.3rem;font-weight:600;line-height:1.3}
+.note strong{font-size:clamp(3.2rem,6vw,4.8rem);line-height:.9;letter-spacing:-.03em;color:var(--ton);margin-right:.1em}
+.note .klein{font-size:1.0625rem;font-weight:400;margin-top:.9rem;line-height:1.45}
+.skala{position:relative;height:14px;margin-top:1rem;border-radius:7px;background:#cdbdc9}
+.skala i{position:absolute;inset:0 auto 0 0;left:0!important;width:80%;border-radius:7px;background:var(--ton)}
+.skala em{position:absolute;top:-6px;bottom:-6px;width:4px;margin-left:-2px;background:#b3003c;outline:2px solid var(--flaeche)}
+.dreiklang{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem 2.6rem;margin-top:1.8rem}
+.dreiklang dt{font-weight:700;color:var(--ton)}
+.dreiklang dd{margin-top:.2rem}
+.weiterlesen{display:inline-block;margin-top:1.1rem;padding:.5rem 0;font-weight:700;color:var(--ton);text-decoration-thickness:2px}
+.weiterlesen:hover{text-decoration-thickness:4px}
+.raster.zwei{grid-template-columns:repeat(2,minmax(0,1fr))}
+.raster+.raster{margin-top:2.8rem}
+.weiter{max-width:46rem}
+.ablauf{margin-top:2rem}
+.ablauf div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(0,4fr);gap:.3rem 2.5rem;align-items:baseline;padding:1.15rem 0;border-top:1px solid var(--linie)}
+.ablauf dt{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.1;font-weight:700;color:var(--ton)}
+.ablauf .womit{color:var(--leise)}
+.person{display:grid;grid-template-columns:clamp(8rem,15vw,11rem) minmax(0,1fr);gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.person img{width:100%;height:auto;border-radius:50%}
+.person p{margin-top:.8rem;font-size:1.25rem;max-width:40em}
+@media (max-width:800px){
+  .auftakt .mitte,.forschung,.dreiklang{grid-template-columns:minmax(0,1fr)}
+  .auftakt{padding:1.8rem 0 8rem}
+  .buehnenbild{margin-top:-6.4rem}
+  .trio{padding-bottom:2.2rem}.trio .mitteBild{width:100%}.trio .handy{width:23%}.trio .links{left:4%}.trio .rechts{right:4%}
+  .raster.zwei{grid-template-columns:minmax(0,1fr)}
+  .ablauf div{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:700px){
+  .name{font-size:1.0625rem}.name img{width:52px;height:52px}
+  .auftakt h1{margin-top:1rem;font-size:clamp(2.35rem,11.5vw,3.2rem);text-wrap:balance}
+  .dabei p{font-size:1.125rem}
+  .dabei .knoepfe{font-size:1.0625rem}.dabei .knopf{flex:1 1 9rem;text-align:center;padding:.8rem .6rem;white-space:nowrap}
+  .raster.zwei,.raster+.raster{margin-top:0}.raster.zwei{margin-top:1.4rem}
+  .geraete{grid-template-columns:minmax(0,1fr) 30%;gap:.8rem}
+  .geraete .telefon{border-radius:.7rem}
+  .person{grid-template-columns:minmax(0,1fr)}.person img{width:8.5rem}
+  .person p{font-size:1.125rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .satz>*,.dabei{animation:fx-auf .7s ease-out backwards}
+  .trio .mitteBild{animation:fx-hoch .9s cubic-bezier(.2,.75,.25,1) .2s backwards}.trio .links{animation:fx-hoch .9s cubic-bezier(.2,.75,.25,1) .45s backwards}.trio .rechts{animation:fx-hoch .9s cubic-bezier(.2,.75,.25,1) .6s backwards}
+  .satz h1{animation-delay:.1s}.dabei{animation-delay:.2s}
+}
